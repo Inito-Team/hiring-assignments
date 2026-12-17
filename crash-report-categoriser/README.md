@@ -131,7 +131,7 @@ Submissions will be evaluated on the following criteria, in descending order of 
 
 ## 8. Submission guidelines
 
-You may use AI tools. Submit a link to a public GitHub repository with its full commit history, containing:
+Submit a link to a public GitHub repository, including the complete commit history and the following deliverables:
 
 ### Source code and tests
 
